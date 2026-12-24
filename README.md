@@ -7,6 +7,8 @@
 
 **The most comprehensive collection of video scraping APIs on GitHub** - 979 ready-to-use APIs for extracting video data, downloading videos, scraping metadata, and more.
 
+<sub>Disclosure: Some links in this repo are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.</sub>
+
 ---
 
 ### 📊 Repository Stats
